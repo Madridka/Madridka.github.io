@@ -1,78 +1,83 @@
 <!doctype html>
 <html lang="ru">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Madridka</title>
-  <style>
-    :root {
-      color-scheme: light;
-      font-family: system-ui, sans-serif;
-      color: #20183a;
-      background: #f5f3ff;
-    }
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Madridka</title>
+    <style>
+      :root {
+        color-scheme: light;
+        font-family: system-ui, sans-serif;
+        color: #20183a;
+        background: #f5f3ff;
+      }
 
-    body {
-      box-sizing: border-box;
-      min-height: 100vh;
-      min-height: 100svh;
-      margin: 0;
-      padding: 1.5rem;
-      display: grid;
-      place-items: center;
-      background: radial-gradient(ellipse at top left, #e4ddff, transparent 65%);
-    }
+      body {
+        box-sizing: border-box;
+        min-height: 100vh;
+        min-height: 100svh;
+        margin: 0;
+        padding: 1.5rem;
+        display: grid;
+        place-items: center;
+        background: radial-gradient(
+          ellipse at top left,
+          #e4ddff,
+          transparent 65%
+        );
+      }
 
-    main {
-      width: min(100%, 42rem);
-    }
+      main {
+        width: min(100%, 42rem);
+      }
 
-    h1 {
-      margin: 0 0 1.5rem;
-      font-size: clamp(2.5rem, 9vw, 5rem);
-      line-height: 1;
-      letter-spacing: -0.06em;
-    }
+      h1 {
+        margin: 0 0 1.5rem;
+        font-size: clamp(2.5rem, 9vw, 5rem);
+        line-height: 1;
+        letter-spacing: -0.06em;
+      }
 
-    nav {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr));
-      gap: 0.75rem;
-    }
+      nav {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr));
+        gap: 0.75rem;
+      }
 
-    nav a {
-      display: flex;
-      align-items: center;
-      box-sizing: border-box;
-      min-height: 5rem;
-      padding: 1rem 1.25rem;
-      border: 1px solid #d9cff5;
-      border-radius: 1rem;
-      background: #fff;
-      color: #3f267b;
-      font-size: 1.125rem;
-      font-weight: 650;
-      text-decoration: none;
-    }
+      nav a {
+        display: flex;
+        align-items: center;
+        box-sizing: border-box;
+        min-height: 5rem;
+        padding: 1rem 1.25rem;
+        border: 1px solid #d9cff5;
+        border-radius: 1rem;
+        background: #fff;
+        color: #3f267b;
+        font-size: 1.125rem;
+        font-weight: 650;
+        text-decoration: none;
+      }
 
-    nav a:hover {
-      border-color: #8160c4;
-      background: #f0eaff;
-    }
+      nav a:hover {
+        border-color: #8160c4;
+        background: #f0eaff;
+      }
 
-    nav a:focus-visible {
-      outline: 2px solid #5934a4;
-      outline-offset: 3px;
-    }
-  </style>
-</head>
-<body>
-  <main>
-    <h1>Madridka</h1>
-    <nav aria-label="Разделы сайта">
-      <a href="/resume/">Моё резюме</a>
-      <a href="/moi_garazh/">Мой гараж</a>
-    </nav>
-  </main>
-</body>
+      nav a:focus-visible {
+        outline: 2px solid #5934a4;
+        outline-offset: 3px;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Madridka</h1>
+      <nav aria-label="Разделы сайта">
+        <a href="/resume/">Моё резюме</a>
+        <a href="/my_garage/">Мой гараж</a>
+        <a href="/my_finance/">Мои финансы</a>
+      </nav>
+    </main>
+  </body>
 </html>
